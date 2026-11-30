@@ -4,136 +4,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agriculture LLC</title>
-
+<title>Our Business Model</title>
 <style>
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont,
-    "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  font-family: Arial, sans-serif;
+  background: #f8f8f5;
+  color: #242820;
+  line-height: 1.7;
 }
 
-/* FIRST SCREEN */
-#login {
-  background: #000;
-  color: #f5f5f7;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 90px 35px;
 }
 
-.login-box {
-  width: 90%;
-  max-width: 360px;
-  text-align: center;
+.label {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: #77806b;
+  margin-bottom: 25px;
 }
 
-.login-box h1 {
-  font-size: 25px;
-  font-weight: 500;
-}
-
-.subtitle {
-  color: #777;
-  font-size: 14px;
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 400;
+  line-height: 1.12;
+  max-width: 750px;
   margin-bottom: 30px;
 }
 
-input {
-  width: 100%;
-  padding: 14px;
-  background: #111;
-  border: 1px solid #333;
-  border-radius: 9px;
-  color: white;
-  font-size: 15px;
-  text-align: center;
+.intro {
+  font-size: 18px;
+  color: #64695e;
+  max-width: 650px;
+  margin-bottom: 85px;
 }
 
-button {
-  width: 100%;
-  padding: 14px;
-  margin-top: 12px;
-  border: none;
-  border-radius: 9px;
-  background: #f5f5f7;
-  color: #000;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
+.section {
+  border-top: 1px solid #dcded5;
+  padding: 35px 0;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 40px;
 }
 
-#error {
-  color: #ff5555;
-  font-size: 13px;
+.section h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 22px;
 }
 
-/* SECOND SCREEN */
-#protected {
-  display: none;
-  min-height: 100vh;
-  background: white;
-  color: black;
-  padding: 45px 50px;
+.section p {
+  max-width: 650px;
+  color: #62665d;
+  font-size: 16px;
 }
 
-#protected h1 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 28px;
-  font-weight: bold;
-  margin: 0;
+.final {
+  margin-top: 55px;
+  padding: 40px;
+  background: #e9ece3;
+  border-radius: 3px;
+}
+
+.final p {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  line-height: 1.65;
+  font-style: italic;
+  color: #343b30;
+}
+
+footer {
+  border-top: 1px solid #dcded5;
+  margin-top: 90px;
+  padding-top: 25px;
+  color: #898d82;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media(max-width: 650px) {
+  .container {
+    padding: 60px 24px;
+  }
+
+  .section {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .final {
+    padding: 28px;
+  }
 }
 </style>
 </head>
-
 <body>
 
-<!-- LOGIN SCREEN -->
-<div id="login">
-  <div class="login-box">
-    <h1>Private Access</h1>
-    <p class="subtitle">Enter your password to continue.</p>
+<main class="container">
 
-    <form onsubmit="checkPassword(event)">
-      <input
-        type="password"
-        id="password"
-        placeholder="Password"
-        required
-      >
+  <div class="label">Our approach</div>
 
-      <button type="submit">Continue</button>
-    </form>
+  <h1>Building connections.<br>Growing together.</h1>
 
-    <p id="error"></p>
+  <p class="intro">
+    Creating a more connected agricultural supply chain
+    through meaningful partnerships, sustainable growth
+    and direct market access.
+  </p>
+
+  <section class="section">
+    <h2>01 / Market Development</h2>
+    <p>
+      We will begin generating revenue by acting as a broker
+      between farmers and emerging markets. By expanding our
+      network, we aim to establish a stable business model
+      before progressing into manufacturing and strategic
+      partnerships.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>02 / Direct Farming</h2>
+    <p>
+      Around Q3, we plan to begin opening our own farms,
+      allowing us to enter the market directly and expand
+      our involvement across the agricultural supply chain.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>03 / Our Business Model</h2>
+    <p>
+      We operate as a partner connecting relevant markets
+      with farms and suppliers. Our business model is built
+      around royalty agreements and commission-based
+      structures, earning a percentage of each final sale.
+    </p>
+  </section>
+
+  <div class="final">
+    <p>
+      We believe in building a business where everyone
+      benefits and every voice is heard. From farmers and
+      suppliers to the customers who receive our products,
+      we aim to create lasting relationships built on
+      fairness, transparency and shared growth.
+    </p>
   </div>
-</div>
 
-<!-- PROTECTED SCREEN -->
-<div id="protected">
-  <h1>Agriculture LLC</h1>
-</div>
+  <footer>
+    AGRICULTURE · PARTNERSHIPS · GROWTH
+  </footer>
 
-<script>
-function checkPassword(event) {
-  event.preventDefault();
-
-  const password = document.getElementById("password").value;
-
-  if (password === "verifybank") {
-    document.getElementById("login").style.display = "none";
-    document.getElementById("protected").style.display = "block";
-  } else {
-    document.getElementById("error").textContent =
-      "Incorrect password. Please try again.";
-  }
-}
-</script>
-
+</main>
 </body>
 </html>
